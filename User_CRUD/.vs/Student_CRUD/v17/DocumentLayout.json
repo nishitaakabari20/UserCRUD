@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Prioxis\\Student_CRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C203965E-59DE-4C98-8E2C-7EB4FF443B94}|..\\User.Service\\User.Service.csproj|e:\\prioxis\\user.service\\repository\\implementation\\userget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF6670C-5ACD-405C-B623-C9FF661F867E}|..\\User.Model\\User.Model.csproj|e:\\prioxis\\user.model\\models\\mysocialdb\\usertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF6670C-5ACD-405C-B623-C9FF661F867E}|..\\User.Model\\User.Model.csproj|e:\\prioxis\\user.model\\responsemodel\\userresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF6670C-5ACD-405C-B623-C9FF661F867E}|..\\User.Model\\User.Model.csproj|e:\\prioxis\\user.model\\requestmodel\\userrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BDECC5B-0370-4CE0-B37C-DD3B964E125B}|..\\CommonLibrary\\CommonLibrary.csproj|e:\\prioxis\\commonlibrary\\commonfiles\\paggination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C203965E-59DE-4C98-8E2C-7EB4FF443B94}|..\\User.Service\\User.Service.csproj|e:\\prioxis\\user.service\\repository\\interface\\iuserget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|e:\\prioxis\\student_crud\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|e:\\prioxis\\student_crud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|e:\\prioxis\\student_crud\\common\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|solutionrelative:common\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|e:\\prioxis\\student_crud\\common\\enumforstatuscode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|solutionrelative:common\\enumforstatuscode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|e:\\prioxis\\student_crud\\common\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E3FF0C-5FB8-4466-82D7-542AF46F37AC}|Student_CRUD.csproj|solutionrelative:common\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRequestModel.cs",
+              "DocumentMoniker": "E:\\Prioxis\\User.Model\\RequestModel\\UserRequestModel.cs",
+              "RelativeDocumentMoniker": "..\\User.Model\\RequestModel\\UserRequestModel.cs",
+              "ToolTip": "E:\\Prioxis\\User.Model\\RequestModel\\UserRequestModel.cs",
+              "RelativeToolTip": "..\\User.Model\\RequestModel\\UserRequestModel.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAA6wCUAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:50:55.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserResponseModel.cs",
+              "DocumentMoniker": "E:\\Prioxis\\User.Model\\ResponseModel\\UserResponseModel.cs",
+              "RelativeDocumentMoniker": "..\\User.Model\\ResponseModel\\UserResponseModel.cs",
+              "ToolTip": "E:\\Prioxis\\User.Model\\ResponseModel\\UserResponseModel.cs",
+              "RelativeToolTip": "..\\User.Model\\ResponseModel\\UserResponseModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:50:38.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserTable.cs",
+              "DocumentMoniker": "E:\\Prioxis\\User.Model\\Models\\MySocialDB\\UserTable.cs",
+              "RelativeDocumentMoniker": "..\\User.Model\\Models\\MySocialDB\\UserTable.cs",
+              "ToolTip": "E:\\Prioxis\\User.Model\\Models\\MySocialDB\\UserTable.cs",
+              "RelativeToolTip": "..\\User.Model\\Models\\MySocialDB\\UserTable.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAA1wCcAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:48:31.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paggination.cs",
+              "DocumentMoniker": "E:\\Prioxis\\CommonLibrary\\CommonFiles\\Paggination.cs",
+              "RelativeDocumentMoniker": "..\\CommonLibrary\\CommonFiles\\Paggination.cs",
+              "ToolTip": "E:\\Prioxis\\CommonLibrary\\CommonFiles\\Paggination.cs",
+              "RelativeToolTip": "..\\CommonLibrary\\CommonFiles\\Paggination.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:30:39.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserGet.cs",
+              "DocumentMoniker": "E:\\Prioxis\\User.Service\\Repository\\Implementation\\UserGet.cs",
+              "RelativeDocumentMoniker": "..\\User.Service\\Repository\\Implementation\\UserGet.cs",
+              "ToolTip": "E:\\Prioxis\\User.Service\\Repository\\Implementation\\UserGet.cs",
+              "RelativeToolTip": "..\\User.Service\\Repository\\Implementation\\UserGet.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAswHUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:35:51.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnumForStatusCode.cs",
+              "DocumentMoniker": "E:\\Prioxis\\Student_CRUD\\Common\\EnumForStatusCode.cs",
+              "RelativeDocumentMoniker": "Common\\EnumForStatusCode.cs",
+              "ToolTip": "E:\\Prioxis\\Student_CRUD\\Common\\EnumForStatusCode.cs",
+              "RelativeToolTip": "Common\\EnumForStatusCode.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T04:24:23.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Prioxis\\Student_CRUD\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Prioxis\\Student_CRUD\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAnwCUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:18:56.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExceptionMiddleWare.cs",
+              "DocumentMoniker": "E:\\Prioxis\\Student_CRUD\\Common\\ExceptionMiddleWare.cs",
+              "RelativeDocumentMoniker": "Common\\ExceptionMiddleWare.cs",
+              "ToolTip": "E:\\Prioxis\\Student_CRUD\\Common\\ExceptionMiddleWare.cs",
+              "RelativeToolTip": "Common\\ExceptionMiddleWare.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:15:54.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserGet.cs",
+              "DocumentMoniker": "E:\\Prioxis\\User.Service\\Repository\\Interface\\IUserGet.cs",
+              "RelativeDocumentMoniker": "..\\User.Service\\Repository\\Interface\\IUserGet.cs",
+              "ToolTip": "E:\\Prioxis\\User.Service\\Repository\\Interface\\IUserGet.cs",
+              "RelativeToolTip": "..\\User.Service\\Repository\\Interface\\IUserGet.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T06:40:11.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\Prioxis\\Student_CRUD\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "E:\\Prioxis\\Student_CRUD\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAowCEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T06:30:07.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "E:\\Prioxis\\Student_CRUD\\Common\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "Common\\AutoMapperProfile.cs",
+              "ToolTip": "E:\\Prioxis\\Student_CRUD\\Common\\AutoMapperProfile.cs",
+              "RelativeToolTip": "Common\\AutoMapperProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:41:36.406Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

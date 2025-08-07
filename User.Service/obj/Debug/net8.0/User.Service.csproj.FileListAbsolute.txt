@@ -1,0 +1,17 @@
+E:\Prioxis\User.Service\bin\Debug\net8.0\User.Service.deps.json
+E:\Prioxis\User.Service\bin\Debug\net8.0\User.Service.runtimeconfig.json
+E:\Prioxis\User.Service\bin\Debug\net8.0\User.Service.dll
+E:\Prioxis\User.Service\bin\Debug\net8.0\User.Service.pdb
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.csproj.AssemblyReference.cache
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.GeneratedMSBuildEditorConfig.editorconfig
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.AssemblyInfoInputs.cache
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.AssemblyInfo.cs
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.csproj.CoreCompileInputs.cache
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.dll
+E:\Prioxis\User.Service\obj\Debug\net8.0\refint\User.Service.dll
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.pdb
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Service.genruntimeconfig.cache
+E:\Prioxis\User.Service\obj\Debug\net8.0\ref\User.Service.dll
+E:\Prioxis\User.Service\bin\Debug\net8.0\User.Model.dll
+E:\Prioxis\User.Service\bin\Debug\net8.0\User.Model.pdb
+E:\Prioxis\User.Service\obj\Debug\net8.0\User.Ser.371CA9EE.Up2Date

@@ -1,0 +1,1177 @@
+2025-08-07 10:37:27.271 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-08-07 10:37:27.432 +05:30 [DBG] Hosting starting
+2025-08-07 10:37:27.981 +05:30 [INF] Now listening on: https://localhost:7087
+2025-08-07 10:37:27.983 +05:30 [INF] Now listening on: http://localhost:5131
+2025-08-07 10:37:27.984 +05:30 [DBG] Loaded hosting startup assembly Student_CRUD
+2025-08-07 10:37:27.985 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-08-07 10:37:27.988 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-08-07 10:37:27.990 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-07 10:37:27.991 +05:30 [INF] Hosting environment: Development
+2025-08-07 10:37:27.993 +05:30 [INF] Content root path: E:\Prioxis\Student_CRUD
+2025-08-07 10:37:27.994 +05:30 [DBG] Hosting started
+2025-08-07 10:37:28.233 +05:30 [DBG] Connection id "0HNELE173UVTV" accepted.
+2025-08-07 10:37:28.344 +05:30 [DBG] Connection id "0HNELE173UVTV" received FIN.
+2025-08-07 10:37:28.368 +05:30 [DBG] Connection id "0HNELE173UVTV" started.
+2025-08-07 10:37:28.495 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-08-07 10:37:28.709 +05:30 [DBG] Connection id "0HNELE173UVTV" stopped.
+2025-08-07 10:37:28.743 +05:30 [DBG] Connection id "0HNELE173UVTV" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:37:32.297 +05:30 [DBG] Connection id "0HNELE173UVU0" accepted.
+2025-08-07 10:37:32.427 +05:30 [DBG] Connection id "0HNELE173UVU0" started.
+2025-08-07 10:37:32.552 +05:30 [DBG] Connection 0HNELE173UVU0 established using the following protocol: "Tls13"
+2025-08-07 10:37:32.678 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/index.html - null null
+2025-08-07 10:37:32.868 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-08-07 10:37:32.902 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-08-07 10:37:32.905 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 10:37:33.071 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2025-08-07 10:37:33.076 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2025-08-07 10:37:33.123 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2025-08-07 10:37:33.128 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2025-08-07 10:37:33.137 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/index.html - 200 null text/html;charset=utf-8 470.4303ms
+2025-08-07 10:37:33.140 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-07 10:37:33.140 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_vs/browserLink - null null
+2025-08-07 10:37:33.176 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 35.3181ms
+2025-08-07 10:37:33.323 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_vs/browserLink - 200 null text/javascript; charset=UTF-8 183.0759ms
+2025-08-07 10:37:33.373 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - null null
+2025-08-07 10:37:33.377 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-08-07 10:37:33.378 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 10:37:33.746 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 373.343ms
+2025-08-07 10:37:35.594 +05:30 [DBG] Connection id "0HNELE173UVU0" received FIN.
+2025-08-07 10:37:35.602 +05:30 [DBG] The connection queue processing loop for 0HNELE173UVU0 completed.
+2025-08-07 10:37:35.608 +05:30 [DBG] Connection id "0HNELE173UVU0" is closed. The last processed stream ID was 7.
+2025-08-07 10:37:35.611 +05:30 [DBG] Connection id "0HNELE173UVU0" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:37:35.623 +05:30 [DBG] Connection id "0HNELE173UVU0" stopped.
+2025-08-07 10:37:54.580 +05:30 [DBG] Connection id "0HNELE173UVU1" accepted.
+2025-08-07 10:37:54.591 +05:30 [DBG] Connection id "0HNELE173UVU1" started.
+2025-08-07 10:37:54.636 +05:30 [DBG] Connection 0HNELE173UVU1 established using the following protocol: "Tls13"
+2025-08-07 10:37:54.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User - null null
+2025-08-07 10:37:54.670 +05:30 [DBG] 1 candidate(s) found for the request path '/api/User'
+2025-08-07 10:37:54.689 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)' with route pattern 'api/User' is valid for the request path '/api/User'
+2025-08-07 10:37:54.694 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)'
+2025-08-07 10:37:54.707 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:37:54.723 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)'
+2025-08-07 10:37:54.807 +05:30 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:37:54.814 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:37:54.817 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:37:54.820 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:37:54.824 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:37:54.827 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:37:54.835 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:37:56.274 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-08-07 10:37:56.579 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:37:58.122 +05:30 [DBG] Entity Framework Core 9.0.8 initialized 'MySocialAppDBContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.8' with options: EngineType=SqlServer 
+2025-08-07 10:37:58.786 +05:30 [DBG] Compiling query expression: 
+'DbSet<UserTable>()
+    .Where(u => u.status != (int?)3)
+    .Select(u => new UserResponseModel{ 
+        UserSID = u.UserSID, 
+        UserName = u.UserName, 
+        Email = u.Email, 
+        PhoneNumber = u.PhoneNumber, 
+        Age = u.Age ?? 0, 
+        status = (int?)(u.status ?? 1) 
+    }
+    )'
+2025-08-07 10:37:59.584 +05:30 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<UserResponseModel>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            UserSID -> 0
+            UserName -> 1
+            Email -> 2
+            PhoneNumber -> 3
+            Age -> 4
+            status -> 5
+        SELECT u.UserSID, u.UserName, u.Email, u.PhoneNumber, COALESCE(u.Age, 0) AS Age, COALESCE(u.status, 1) AS status
+        FROM UserTable AS u
+        WHERE u.status != 3) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            UserSID -> 0
+            UserName -> 1
+            Email -> 2
+            PhoneNumber -> 3
+            Age -> 4
+            status -> 5
+        SELECT u.UserSID, u.UserName, u.Email, u.PhoneNumber, COALESCE(u.Age, 0) AS Age, COALESCE(u.status, 1) AS status
+        FROM UserTable AS u
+        WHERE u.status != 3, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        string value1;
+        string value2;
+        string value3;
+        string value4;
+        int? value5;
+        int? value6;
+        value1 = dataReader.IsDBNull(0) ? default(string) : dataReader.GetString(0);
+        value2 = dataReader.IsDBNull(1) ? default(string) : dataReader.GetString(1);
+        value3 = dataReader.IsDBNull(2) ? default(string) : dataReader.GetString(2);
+        value4 = dataReader.IsDBNull(3) ? default(string) : dataReader.GetString(3);
+        value5 = dataReader.IsDBNull(4) ? default(int?) : (int?)dataReader.GetInt32(4);
+        value6 = dataReader.IsDBNull(5) ? default(int?) : (int?)dataReader.GetInt32(5);
+        return new UserResponseModel{ 
+            UserSID = value1, 
+            UserName = value2, 
+            Email = value3, 
+            PhoneNumber = value4, 
+            Age = (int)value5, 
+            status = value6 
+        }
+        ;
+    }, 
+    contextType: User.Model.Models.MySocialDB.MySocialAppDBContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-07 10:37:59.723 +05:30 [DBG] Creating DbConnection.
+2025-08-07 10:37:59.783 +05:30 [DBG] Created DbConnection. (58ms).
+2025-08-07 10:37:59.791 +05:30 [DBG] Opening connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:38:01.749 +05:30 [DBG] Opened connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:38:01.761 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-07 10:38:01.775 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (15ms).
+2025-08-07 10:38:01.783 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (25ms).
+2025-08-07 10:38:01.805 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserSID], [u].[UserName], [u].[Email], [u].[PhoneNumber], COALESCE([u].[Age], 0) AS [Age], COALESCE([u].[status], 1) AS [status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] <> 3 OR [u].[status] IS NULL
+2025-08-07 10:38:02.006 +05:30 [INF] Executed DbCommand (202ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserSID], [u].[UserName], [u].[Email], [u].[PhoneNumber], COALESCE([u].[Age], 0) AS [Age], COALESCE([u].[status], 1) AS [status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] <> 3 OR [u].[status] IS NULL
+2025-08-07 10:38:02.047 +05:30 [DBG] Closing data reader to 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:38:02.077 +05:30 [DBG] A data reader for 'UserCRUD' on server 'ADMIN' is being disposed after spending 46ms reading results.
+2025-08-07 10:38:02.112 +05:30 [DBG] Closing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:38:02.132 +05:30 [DBG] Closed connection to database 'UserCRUD' on server 'ADMIN' (19ms).
+2025-08-07 10:38:02.143 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:38:02.152 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:38:02.154 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:38:02.157 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:38:02.160 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-07 10:38:02.164 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[User.Model.ResponseModel.UserResponseModel, User.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-07 10:38:02.268 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.GetAll (Student_CRUD) in 7427.919ms
+2025-08-07 10:38:02.272 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)'
+2025-08-07 10:38:02.280 +05:30 [DBG] 'MySocialAppDBContext' disposed.
+2025-08-07 10:38:02.309 +05:30 [DBG] Disposing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:38:02.314 +05:30 [DBG] Disposed connection to database '' on server '' (6ms).
+2025-08-07 10:38:02.317 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User - 200 null application/json; charset=utf-8 7672.1173ms
+2025-08-07 10:38:10.621 +05:30 [DBG] Connection id "0HNELE173UVU1" received FIN.
+2025-08-07 10:38:10.624 +05:30 [DBG] Connection id "0HNELE173UVU1" is closed. The last processed stream ID was 1.
+2025-08-07 10:38:10.625 +05:30 [DBG] The connection queue processing loop for 0HNELE173UVU1 completed.
+2025-08-07 10:38:10.627 +05:30 [DBG] Connection id "0HNELE173UVU1" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:38:10.634 +05:30 [DBG] Connection id "0HNELE173UVU1" stopped.
+2025-08-07 10:39:59.448 +05:30 [DBG] Connection id "0HNELE173UVU2" accepted.
+2025-08-07 10:39:59.460 +05:30 [DBG] Connection id "0HNELE173UVU2" started.
+2025-08-07 10:39:59.465 +05:30 [DBG] Connection 0HNELE173UVU2 established using the following protocol: "Tls13"
+2025-08-07 10:39:59.470 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - null null
+2025-08-07 10:39:59.477 +05:30 [DBG] 2 candidate(s) found for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:39:59.477 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)' with route pattern 'api/User/pagedAndSearch' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:39:59.479 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetById (Student_CRUD)' with route pattern 'api/User/{sid}' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:39:59.480 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:39:59.481 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:39:59.481 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:39:59.509 +05:30 [INF] Route matched with {action = "GetPaginatedUsers", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetPaginatedUsers(System.String, Int32, Int32) on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:39:59.511 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:39:59.520 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:39:59.523 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:39:59.525 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:39:59.528 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:39:59.532 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:39:59.536 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:39:59.568 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' ...
+2025-08-07 10:39:59.572 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' using the name '' in request data ...
+2025-08-07 10:39:59.574 +05:30 [DBG] Could not find a value in the request with name '' for binding parameter 'name' of type 'System.String'.
+2025-08-07 10:39:59.576 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:39:59.582 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:39:59.584 +05:30 [DBG] Attempting to validate the bound parameter 'name' of type 'System.String' ...
+2025-08-07 10:39:59.588 +05:30 [DBG] Done attempting to validate the bound parameter 'name' of type 'System.String'.
+2025-08-07 10:39:59.591 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:39:59.595 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' using the name 'pageNumber' in request data ...
+2025-08-07 10:39:59.599 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:39:59.600 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:39:59.602 +05:30 [DBG] Attempting to validate the bound parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:39:59.604 +05:30 [DBG] Done attempting to validate the bound parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:39:59.606 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:39:59.614 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' using the name 'pageSize' in request data ...
+2025-08-07 10:39:59.615 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:39:59.617 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:39:59.618 +05:30 [DBG] Attempting to validate the bound parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:39:59.620 +05:30 [DBG] Done attempting to validate the bound parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:39:59.641 +05:30 [DBG] Entity Framework Core 9.0.8 initialized 'MySocialAppDBContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.8' with options: EngineType=SqlServer 
+2025-08-07 10:39:59.648 +05:30 [DBG] Compiling query expression: 
+'DbSet<UserTable>()
+    .Where(u => u.status == (int?)1)
+    .Skip(__p_0)
+    .Take(__p_1)'
+2025-08-07 10:39:59.655 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-08-07 10:39:59.660 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-08-07 10:39:59.726 +05:30 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<UserTable>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: UserTable.UserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: UserTable.Age (int?), 1], [Property: UserTable.Email (string) MaxLength(100) ANSI, 2], [Property: UserTable.Password (string) MaxLength(100) ANSI, 3], [Property: UserTable.PhoneNumber (string) MaxLength(100) ANSI, 4], [Property: UserTable.UserName (string) MaxLength(100) ANSI, 5], [Property: UserTable.UserSID (string) MaxLength(100) ANSI, 6], [Property: UserTable.status (int?), 7] }
+        SELECT u.UserId, u.Age, u.Email, u.Password, u.PhoneNumber, u.UserName, u.UserSID, u.status
+        FROM UserTable AS u
+        WHERE u.status == 1
+        OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: UserTable.UserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: UserTable.Age (int?), 1], [Property: UserTable.Email (string) MaxLength(100) ANSI, 2], [Property: UserTable.Password (string) MaxLength(100) ANSI, 3], [Property: UserTable.PhoneNumber (string) MaxLength(100) ANSI, 4], [Property: UserTable.UserName (string) MaxLength(100) ANSI, 5], [Property: UserTable.UserSID (string) MaxLength(100) ANSI, 6], [Property: UserTable.status (int?), 7] }
+        SELECT u.UserId, u.Age, u.Email, u.Password, u.PhoneNumber, u.UserName, u.UserSID, u.status
+        FROM UserTable AS u
+        WHERE u.status == 1
+        OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        UserTable entity;
+        entity = 
+        {
+            MaterializationContext materializationContext1;
+            IEntityType entityType1;
+            UserTable instance1;
+            InternalEntityEntry entry1;
+            bool hasNullKey1;
+            materializationContext1 = new MaterializationContext(
+                [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                queryContext.Context
+            );
+            instance1 = default(UserTable);
+            entry1 = queryContext.TryGetEntry(
+                key: [LIFTABLE Constant: Key: UserTable.UserId PK | Resolver: c => c.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable").FindPrimaryKey()], 
+                keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                throwOnNullKey: True, 
+                hasNullKey: hasNullKey1);
+            !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+            {
+                entityType1 = entry1.EntityType;
+                return instance1 = (UserTable)entry1.Entity;
+            } : 
+            {
+                ISnapshot shadowSnapshot1;
+                shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                entityType1 = [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")];
+                instance1 = switch (entityType1)
+                {
+                    case [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")]: 
+                        {
+                            return 
+                            {
+                                UserTable instance;
+                                instance = new UserTable();
+                                instance.<UserId>k__BackingField = dataReader.GetInt32(0);
+                                instance.<Age>k__BackingField = dataReader.IsDBNull(1) ? default(int?) : (int?)dataReader.GetInt32(1);
+                                instance.<Email>k__BackingField = dataReader.IsDBNull(2) ? default(string) : dataReader.GetString(2);
+                                instance.<Password>k__BackingField = dataReader.IsDBNull(3) ? default(string) : dataReader.GetString(3);
+                                instance.<PhoneNumber>k__BackingField = dataReader.IsDBNull(4) ? default(string) : dataReader.GetString(4);
+                                instance.<UserName>k__BackingField = dataReader.IsDBNull(5) ? default(string) : dataReader.GetString(5);
+                                instance.<UserSID>k__BackingField = dataReader.IsDBNull(6) ? default(string) : dataReader.GetString(6);
+                                instance.<status>k__BackingField = dataReader.IsDBNull(7) ? default(int?) : (int?)dataReader.GetInt32(7);
+                                (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                    context: materializationContext1.Context, 
+                                    entity: instance, 
+                                    queryTrackingBehavior: TrackAll, 
+                                    structuralType: [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")]) : default(void);
+                                return instance;
+                            }}
+                    default: 
+                        default(UserTable)
+                }
+                ;
+                entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                    entityType: entityType1, 
+                    entity: instance1, 
+                    snapshot: shadowSnapshot1);
+                return instance1;
+            } : default(void);
+            return instance1;
+        };
+        return entity;
+    }, 
+    contextType: User.Model.Models.MySocialDB.MySocialAppDBContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-07 10:39:59.740 +05:30 [DBG] Creating DbConnection.
+2025-08-07 10:39:59.741 +05:30 [DBG] Created DbConnection. (0ms).
+2025-08-07 10:39:59.741 +05:30 [DBG] Opening connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:39:59.743 +05:30 [DBG] Opened connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:39:59.744 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-07 10:39:59.745 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2025-08-07 10:39:59.749 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (5ms).
+2025-08-07 10:39:59.754 +05:30 [DBG] Executing DbCommand [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:39:59.899 +05:30 [INF] Executed DbCommand (148ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:39:59.942 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:39:59.975 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:39:59.976 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:39:59.977 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:39:59.978 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:39:59.980 +05:30 [DBG] Closing data reader to 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:39:59.982 +05:30 [DBG] A data reader for 'UserCRUD' on server 'ADMIN' is being disposed after spending 82ms reading results.
+2025-08-07 10:39:59.984 +05:30 [DBG] Closing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:39:59.986 +05:30 [DBG] Closed connection to database 'UserCRUD' on server 'ADMIN' (1ms).
+2025-08-07 10:40:00.024 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:40:00.060 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:40:00.060 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:40:00.067 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:40:00.070 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-07 10:40:00.071 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[User.Model.ResponseModel.UserResponseModel, User.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-07 10:40:00.073 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD) in 540.7672ms
+2025-08-07 10:40:00.076 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:40:00.083 +05:30 [DBG] 'MySocialAppDBContext' disposed.
+2025-08-07 10:40:00.131 +05:30 [DBG] Disposing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:40:00.134 +05:30 [DBG] Disposed connection to database '' on server '' (2ms).
+2025-08-07 10:40:00.156 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - 200 null application/json; charset=utf-8 687.9873ms
+2025-08-07 10:40:00.787 +05:30 [DBG] Connection id "0HNELE173UVU2" received FIN.
+2025-08-07 10:40:00.789 +05:30 [DBG] Connection id "0HNELE173UVU2" is closed. The last processed stream ID was 1.
+2025-08-07 10:40:00.789 +05:30 [DBG] The connection queue processing loop for 0HNELE173UVU2 completed.
+2025-08-07 10:40:00.790 +05:30 [DBG] Connection id "0HNELE173UVU2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:40:00.795 +05:30 [DBG] Connection id "0HNELE173UVU2" stopped.
+2025-08-07 10:40:03.245 +05:30 [DBG] Connection id "0HNELE173UVU3" accepted.
+2025-08-07 10:40:03.253 +05:30 [DBG] Connection id "0HNELE173UVU3" started.
+2025-08-07 10:40:03.260 +05:30 [DBG] Connection 0HNELE173UVU3 established using the following protocol: "Tls13"
+2025-08-07 10:40:03.264 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - null null
+2025-08-07 10:40:03.269 +05:30 [DBG] 2 candidate(s) found for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:40:03.273 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)' with route pattern 'api/User/pagedAndSearch' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:40:03.275 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetById (Student_CRUD)' with route pattern 'api/User/{sid}' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:40:03.276 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:40:03.278 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:40:03.280 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:40:03.282 +05:30 [INF] Route matched with {action = "GetPaginatedUsers", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetPaginatedUsers(System.String, Int32, Int32) on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:40:03.284 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:40:03.286 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:40:03.291 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:40:03.293 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:40:03.294 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:40:03.295 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:40:03.301 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:40:03.303 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' ...
+2025-08-07 10:40:03.304 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' using the name '' in request data ...
+2025-08-07 10:40:03.305 +05:30 [DBG] Could not find a value in the request with name '' for binding parameter 'name' of type 'System.String'.
+2025-08-07 10:40:03.306 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:40:03.307 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:40:03.307 +05:30 [DBG] Attempting to validate the bound parameter 'name' of type 'System.String' ...
+2025-08-07 10:40:03.308 +05:30 [DBG] Done attempting to validate the bound parameter 'name' of type 'System.String'.
+2025-08-07 10:40:03.309 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:40:03.310 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' using the name 'pageNumber' in request data ...
+2025-08-07 10:40:03.311 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:40:03.311 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:40:03.315 +05:30 [DBG] Attempting to validate the bound parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:40:03.315 +05:30 [DBG] Done attempting to validate the bound parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:40:03.316 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:40:03.318 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' using the name 'pageSize' in request data ...
+2025-08-07 10:40:03.320 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:40:03.321 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:40:03.321 +05:30 [DBG] Attempting to validate the bound parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:40:03.322 +05:30 [DBG] Done attempting to validate the bound parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:40:03.393 +05:30 [DBG] Entity Framework Core 9.0.8 initialized 'MySocialAppDBContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.8' with options: EngineType=SqlServer 
+2025-08-07 10:40:03.401 +05:30 [DBG] Creating DbConnection.
+2025-08-07 10:40:03.401 +05:30 [DBG] Created DbConnection. (0ms).
+2025-08-07 10:40:03.402 +05:30 [DBG] Opening connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:40:03.403 +05:30 [DBG] Opened connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:40:03.404 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-07 10:40:03.404 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-08-07 10:40:03.405 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (1ms).
+2025-08-07 10:40:03.406 +05:30 [DBG] Executing DbCommand [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:40:03.410 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:40:03.414 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:40:03.415 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:40:03.417 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:40:03.418 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:40:03.419 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:40:03.420 +05:30 [DBG] Closing data reader to 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:40:03.422 +05:30 [DBG] A data reader for 'UserCRUD' on server 'ADMIN' is being disposed after spending 7ms reading results.
+2025-08-07 10:40:03.423 +05:30 [DBG] Closing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:40:03.424 +05:30 [DBG] Closed connection to database 'UserCRUD' on server 'ADMIN' (1ms).
+2025-08-07 10:40:03.426 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:40:03.433 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:40:03.434 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:40:03.435 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:40:03.436 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-07 10:40:03.438 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[User.Model.ResponseModel.UserResponseModel, User.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-07 10:40:03.439 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD) in 144.1482ms
+2025-08-07 10:40:03.450 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:40:03.451 +05:30 [DBG] 'MySocialAppDBContext' disposed.
+2025-08-07 10:40:03.453 +05:30 [DBG] Disposing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:40:03.454 +05:30 [DBG] Disposed connection to database '' on server '' (1ms).
+2025-08-07 10:40:03.455 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - 200 null application/json; charset=utf-8 190.9634ms
+2025-08-07 10:40:10.801 +05:30 [DBG] Connection id "0HNELE173UVU3" received FIN.
+2025-08-07 10:40:10.802 +05:30 [DBG] Connection id "0HNELE173UVU3" is closed. The last processed stream ID was 1.
+2025-08-07 10:40:10.802 +05:30 [DBG] The connection queue processing loop for 0HNELE173UVU3 completed.
+2025-08-07 10:40:10.803 +05:30 [DBG] Connection id "0HNELE173UVU3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:40:10.816 +05:30 [DBG] Connection id "0HNELE173UVU3" stopped.
+2025-08-07 10:42:21.409 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-08-07 10:42:21.530 +05:30 [DBG] Hosting starting
+2025-08-07 10:42:21.834 +05:30 [INF] Now listening on: https://localhost:7087
+2025-08-07 10:42:21.836 +05:30 [INF] Now listening on: http://localhost:5131
+2025-08-07 10:42:21.836 +05:30 [DBG] Loaded hosting startup assembly Student_CRUD
+2025-08-07 10:42:21.837 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-08-07 10:42:21.837 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-08-07 10:42:21.839 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-07 10:42:21.839 +05:30 [INF] Hosting environment: Development
+2025-08-07 10:42:21.840 +05:30 [INF] Content root path: E:\Prioxis\Student_CRUD
+2025-08-07 10:42:21.841 +05:30 [DBG] Hosting started
+2025-08-07 10:42:22.098 +05:30 [DBG] Connection id "0HNELE3UMFICP" accepted.
+2025-08-07 10:42:22.098 +05:30 [DBG] Connection id "0HNELE3UMFICQ" accepted.
+2025-08-07 10:42:22.101 +05:30 [DBG] Connection id "0HNELE3UMFICP" started.
+2025-08-07 10:42:22.103 +05:30 [DBG] Connection id "0HNELE3UMFICQ" started.
+2025-08-07 10:42:22.136 +05:30 [DBG] Connection id "0HNELE3UMFICQ" received FIN.
+2025-08-07 10:42:22.136 +05:30 [DBG] Connection id "0HNELE3UMFICP" received FIN.
+2025-08-07 10:42:22.149 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-08-07 10:42:22.149 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-08-07 10:42:22.195 +05:30 [DBG] Connection id "0HNELE3UMFICQ" stopped.
+2025-08-07 10:42:22.195 +05:30 [DBG] Connection id "0HNELE3UMFICP" stopped.
+2025-08-07 10:42:22.202 +05:30 [DBG] Connection id "0HNELE3UMFICQ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:42:22.202 +05:30 [DBG] Connection id "0HNELE3UMFICP" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:42:22.817 +05:30 [DBG] Connection id "0HNELE3UMFICR" accepted.
+2025-08-07 10:42:22.818 +05:30 [DBG] Connection id "0HNELE3UMFICR" started.
+2025-08-07 10:42:22.870 +05:30 [DBG] Connection 0HNELE3UMFICR established using the following protocol: "Tls13"
+2025-08-07 10:42:22.931 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/index.html - null null
+2025-08-07 10:42:23.036 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-08-07 10:42:23.056 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-08-07 10:42:23.058 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 10:42:23.166 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2025-08-07 10:42:23.167 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2025-08-07 10:42:23.195 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2025-08-07 10:42:23.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_vs/browserLink - null null
+2025-08-07 10:42:23.218 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-07 10:42:23.221 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2025-08-07 10:42:23.235 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 16.4337ms
+2025-08-07 10:42:23.241 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/index.html - 200 null text/html;charset=utf-8 315.8787ms
+2025-08-07 10:42:23.276 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.4629ms
+2025-08-07 10:42:23.319 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - null null
+2025-08-07 10:42:23.327 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-08-07 10:42:23.328 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 10:42:23.493 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 175.4191ms
+2025-08-07 10:42:25.991 +05:30 [DBG] Connection id "0HNELE3UMFICR" received FIN.
+2025-08-07 10:42:25.995 +05:30 [DBG] The connection queue processing loop for 0HNELE3UMFICR completed.
+2025-08-07 10:42:25.997 +05:30 [DBG] Connection id "0HNELE3UMFICR" is closed. The last processed stream ID was 7.
+2025-08-07 10:42:25.999 +05:30 [DBG] Connection id "0HNELE3UMFICR" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:42:26.005 +05:30 [DBG] Connection id "0HNELE3UMFICR" stopped.
+2025-08-07 10:42:59.903 +05:30 [DBG] Connection id "0HNELE3UMFICS" accepted.
+2025-08-07 10:42:59.919 +05:30 [DBG] Connection id "0HNELE3UMFICS" started.
+2025-08-07 10:42:59.928 +05:30 [DBG] Connection 0HNELE3UMFICS established using the following protocol: "Tls13"
+2025-08-07 10:42:59.932 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User/log - null null
+2025-08-07 10:42:59.938 +05:30 [DBG] 2 candidate(s) found for the request path '/api/User/log'
+2025-08-07 10:42:59.943 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)' with route pattern 'api/User/log' is valid for the request path '/api/User/log'
+2025-08-07 10:42:59.946 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetById (Student_CRUD)' with route pattern 'api/User/{sid}' is valid for the request path '/api/User/log'
+2025-08-07 10:42:59.948 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)'
+2025-08-07 10:42:59.954 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:42:59.959 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)'
+2025-08-07 10:42:59.992 +05:30 [INF] Route matched with {action = "LogTest", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LogTest() on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:42:59.997 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:42:59.998 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:42:59.999 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:43:00.001 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:43:00.002 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:43:00.005 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:43:00.218 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-08-07 10:43:00.324 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:43:00.328 +05:30 [INF] LogTest endpoint called.
+2025-08-07 10:43:00.332 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:43:00.336 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:43:00.338 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:43:00.338 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:43:00.341 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response.
+2025-08-07 10:43:00.343 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2025-08-07 10:43:00.348 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.LogTest (Student_CRUD) in 342.7346ms
+2025-08-07 10:43:00.351 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)'
+2025-08-07 10:43:00.360 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User/log - 200 null text/plain; charset=utf-8 427.6438ms
+2025-08-07 10:43:06.037 +05:30 [DBG] Connection id "0HNELE3UMFICS" received FIN.
+2025-08-07 10:43:06.040 +05:30 [DBG] Connection id "0HNELE3UMFICS" is closed. The last processed stream ID was 1.
+2025-08-07 10:43:06.040 +05:30 [DBG] The connection queue processing loop for 0HNELE3UMFICS completed.
+2025-08-07 10:43:06.041 +05:30 [DBG] Connection id "0HNELE3UMFICS" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:43:06.051 +05:30 [DBG] Connection id "0HNELE3UMFICS" stopped.
+2025-08-07 10:43:13.790 +05:30 [DBG] Connection id "0HNELE3UMFICT" accepted.
+2025-08-07 10:43:13.798 +05:30 [DBG] Connection id "0HNELE3UMFICT" started.
+2025-08-07 10:43:13.802 +05:30 [DBG] Connection 0HNELE3UMFICT established using the following protocol: "Tls13"
+2025-08-07 10:43:13.804 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - null null
+2025-08-07 10:43:13.806 +05:30 [DBG] 2 candidate(s) found for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:43:13.807 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)' with route pattern 'api/User/pagedAndSearch' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:43:13.809 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetById (Student_CRUD)' with route pattern 'api/User/{sid}' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:43:13.810 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:43:13.811 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:43:13.812 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:43:13.824 +05:30 [INF] Route matched with {action = "GetPaginatedUsers", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetPaginatedUsers(System.String, Int32, Int32) on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:43:13.826 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:43:13.827 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:43:13.828 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:43:13.829 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:43:13.830 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:43:13.830 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:43:13.838 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:43:13.867 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' ...
+2025-08-07 10:43:13.872 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' using the name '' in request data ...
+2025-08-07 10:43:13.877 +05:30 [DBG] Could not find a value in the request with name '' for binding parameter 'name' of type 'System.String'.
+2025-08-07 10:43:13.878 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:43:13.878 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:43:13.879 +05:30 [DBG] Attempting to validate the bound parameter 'name' of type 'System.String' ...
+2025-08-07 10:43:13.881 +05:30 [DBG] Done attempting to validate the bound parameter 'name' of type 'System.String'.
+2025-08-07 10:43:13.883 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:43:13.884 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' using the name 'pageNumber' in request data ...
+2025-08-07 10:43:13.887 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:43:13.889 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:43:13.892 +05:30 [DBG] Attempting to validate the bound parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:43:13.894 +05:30 [DBG] Done attempting to validate the bound parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:43:13.895 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:43:13.896 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' using the name 'pageSize' in request data ...
+2025-08-07 10:43:13.897 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:43:13.898 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:43:13.899 +05:30 [DBG] Attempting to validate the bound parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:43:13.899 +05:30 [DBG] Done attempting to validate the bound parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:43:14.387 +05:30 [DBG] Entity Framework Core 9.0.8 initialized 'MySocialAppDBContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.8' with options: EngineType=SqlServer 
+2025-08-07 10:43:14.496 +05:30 [DBG] Compiling query expression: 
+'DbSet<UserTable>()
+    .Where(u => u.status == (int?)1)
+    .Skip(__p_0)
+    .Take(__p_1)'
+2025-08-07 10:43:14.713 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-08-07 10:43:14.715 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-08-07 10:43:14.842 +05:30 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<UserTable>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: UserTable.UserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: UserTable.Age (int?), 1], [Property: UserTable.Email (string) MaxLength(100) ANSI, 2], [Property: UserTable.Password (string) MaxLength(100) ANSI, 3], [Property: UserTable.PhoneNumber (string) MaxLength(100) ANSI, 4], [Property: UserTable.UserName (string) MaxLength(100) ANSI, 5], [Property: UserTable.UserSID (string) MaxLength(100) ANSI, 6], [Property: UserTable.status (int?), 7] }
+        SELECT u.UserId, u.Age, u.Email, u.Password, u.PhoneNumber, u.UserName, u.UserSID, u.status
+        FROM UserTable AS u
+        WHERE u.status == 1
+        OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: UserTable.UserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: UserTable.Age (int?), 1], [Property: UserTable.Email (string) MaxLength(100) ANSI, 2], [Property: UserTable.Password (string) MaxLength(100) ANSI, 3], [Property: UserTable.PhoneNumber (string) MaxLength(100) ANSI, 4], [Property: UserTable.UserName (string) MaxLength(100) ANSI, 5], [Property: UserTable.UserSID (string) MaxLength(100) ANSI, 6], [Property: UserTable.status (int?), 7] }
+        SELECT u.UserId, u.Age, u.Email, u.Password, u.PhoneNumber, u.UserName, u.UserSID, u.status
+        FROM UserTable AS u
+        WHERE u.status == 1
+        OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        UserTable entity;
+        entity = 
+        {
+            MaterializationContext materializationContext1;
+            IEntityType entityType1;
+            UserTable instance1;
+            InternalEntityEntry entry1;
+            bool hasNullKey1;
+            materializationContext1 = new MaterializationContext(
+                [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                queryContext.Context
+            );
+            instance1 = default(UserTable);
+            entry1 = queryContext.TryGetEntry(
+                key: [LIFTABLE Constant: Key: UserTable.UserId PK | Resolver: c => c.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable").FindPrimaryKey()], 
+                keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                throwOnNullKey: True, 
+                hasNullKey: hasNullKey1);
+            !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+            {
+                entityType1 = entry1.EntityType;
+                return instance1 = (UserTable)entry1.Entity;
+            } : 
+            {
+                ISnapshot shadowSnapshot1;
+                shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                entityType1 = [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")];
+                instance1 = switch (entityType1)
+                {
+                    case [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")]: 
+                        {
+                            return 
+                            {
+                                UserTable instance;
+                                instance = new UserTable();
+                                instance.<UserId>k__BackingField = dataReader.GetInt32(0);
+                                instance.<Age>k__BackingField = dataReader.IsDBNull(1) ? default(int?) : (int?)dataReader.GetInt32(1);
+                                instance.<Email>k__BackingField = dataReader.IsDBNull(2) ? default(string) : dataReader.GetString(2);
+                                instance.<Password>k__BackingField = dataReader.IsDBNull(3) ? default(string) : dataReader.GetString(3);
+                                instance.<PhoneNumber>k__BackingField = dataReader.IsDBNull(4) ? default(string) : dataReader.GetString(4);
+                                instance.<UserName>k__BackingField = dataReader.IsDBNull(5) ? default(string) : dataReader.GetString(5);
+                                instance.<UserSID>k__BackingField = dataReader.IsDBNull(6) ? default(string) : dataReader.GetString(6);
+                                instance.<status>k__BackingField = dataReader.IsDBNull(7) ? default(int?) : (int?)dataReader.GetInt32(7);
+                                (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                    context: materializationContext1.Context, 
+                                    entity: instance, 
+                                    queryTrackingBehavior: TrackAll, 
+                                    structuralType: [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")]) : default(void);
+                                return instance;
+                            }}
+                    default: 
+                        default(UserTable)
+                }
+                ;
+                entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                    entityType: entityType1, 
+                    entity: instance1, 
+                    snapshot: shadowSnapshot1);
+                return instance1;
+            } : default(void);
+            return instance1;
+        };
+        return entity;
+    }, 
+    contextType: User.Model.Models.MySocialDB.MySocialAppDBContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-07 10:43:14.882 +05:30 [DBG] Creating DbConnection.
+2025-08-07 10:43:14.912 +05:30 [DBG] Created DbConnection. (28ms).
+2025-08-07 10:43:14.915 +05:30 [DBG] Opening connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:43:15.366 +05:30 [DBG] Opened connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:43:15.375 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-07 10:43:15.383 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (10ms).
+2025-08-07 10:43:15.395 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (23ms).
+2025-08-07 10:43:15.405 +05:30 [DBG] Executing DbCommand [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:43:15.458 +05:30 [INF] Executed DbCommand (54ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:43:15.502 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:43:15.539 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:43:15.542 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:43:15.543 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:43:15.544 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:43:15.547 +05:30 [DBG] Closing data reader to 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:43:15.558 +05:30 [DBG] A data reader for 'UserCRUD' on server 'ADMIN' is being disposed after spending 91ms reading results.
+2025-08-07 10:43:15.561 +05:30 [DBG] Closing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:43:15.568 +05:30 [DBG] Closed connection to database 'UserCRUD' on server 'ADMIN' (7ms).
+2025-08-07 10:43:15.592 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:43:15.597 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:43:15.597 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:43:15.598 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:43:15.599 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-07 10:43:15.600 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[User.Model.ResponseModel.UserResponseModel, User.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-07 10:43:15.648 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD) in 1817.7171ms
+2025-08-07 10:43:15.650 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:43:15.652 +05:30 [DBG] 'MySocialAppDBContext' disposed.
+2025-08-07 10:43:15.662 +05:30 [DBG] Disposing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:43:15.667 +05:30 [DBG] Disposed connection to database '' on server '' (4ms).
+2025-08-07 10:43:15.669 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - 200 null application/json; charset=utf-8 1865.1517ms
+2025-08-07 10:43:16.046 +05:30 [DBG] Connection id "0HNELE3UMFICT" received FIN.
+2025-08-07 10:43:16.049 +05:30 [DBG] Connection id "0HNELE3UMFICT" is closed. The last processed stream ID was 1.
+2025-08-07 10:43:16.049 +05:30 [DBG] The connection queue processing loop for 0HNELE3UMFICT completed.
+2025-08-07 10:43:16.051 +05:30 [DBG] Connection id "0HNELE3UMFICT" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:43:16.061 +05:30 [DBG] Connection id "0HNELE3UMFICT" stopped.
+2025-08-07 10:48:01.827 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-08-07 10:48:02.028 +05:30 [DBG] Hosting starting
+2025-08-07 10:48:02.413 +05:30 [INF] Now listening on: https://localhost:7087
+2025-08-07 10:48:02.415 +05:30 [INF] Now listening on: http://localhost:5131
+2025-08-07 10:48:02.416 +05:30 [DBG] Loaded hosting startup assembly Student_CRUD
+2025-08-07 10:48:02.417 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-08-07 10:48:02.417 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-08-07 10:48:02.419 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-07 10:48:02.420 +05:30 [INF] Hosting environment: Development
+2025-08-07 10:48:02.421 +05:30 [INF] Content root path: E:\Prioxis\Student_CRUD
+2025-08-07 10:48:02.422 +05:30 [DBG] Hosting started
+2025-08-07 10:48:02.633 +05:30 [DBG] Connection id "0HNELE7462PUS" accepted.
+2025-08-07 10:48:02.635 +05:30 [DBG] Connection id "0HNELE7462PUS" started.
+2025-08-07 10:48:02.640 +05:30 [DBG] Connection id "0HNELE7462PUT" accepted.
+2025-08-07 10:48:02.641 +05:30 [DBG] Connection id "0HNELE7462PUT" started.
+2025-08-07 10:48:02.677 +05:30 [DBG] Connection id "0HNELE7462PUS" received FIN.
+2025-08-07 10:48:02.677 +05:30 [DBG] Connection id "0HNELE7462PUT" received FIN.
+2025-08-07 10:48:02.690 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-08-07 10:48:02.690 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-08-07 10:48:02.776 +05:30 [DBG] Connection id "0HNELE7462PUT" stopped.
+2025-08-07 10:48:02.777 +05:30 [DBG] Connection id "0HNELE7462PUS" stopped.
+2025-08-07 10:48:02.791 +05:30 [DBG] Connection id "0HNELE7462PUT" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:48:02.791 +05:30 [DBG] Connection id "0HNELE7462PUS" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:48:03.567 +05:30 [DBG] Connection id "0HNELE7462PUU" accepted.
+2025-08-07 10:48:03.600 +05:30 [DBG] Connection id "0HNELE7462PUU" started.
+2025-08-07 10:48:03.744 +05:30 [DBG] Connection 0HNELE7462PUU established using the following protocol: "Tls13"
+2025-08-07 10:48:03.977 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/index.html - null null
+2025-08-07 10:48:04.233 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-08-07 10:48:04.286 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-08-07 10:48:04.292 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 10:48:04.483 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2025-08-07 10:48:04.488 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2025-08-07 10:48:04.518 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2025-08-07 10:48:04.520 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2025-08-07 10:48:04.525 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/index.html - 200 null text/html;charset=utf-8 568.8072ms
+2025-08-07 10:48:04.585 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_vs/browserLink - null null
+2025-08-07 10:48:04.585 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-07 10:48:04.605 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 18.1218ms
+2025-08-07 10:48:04.661 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.0159ms
+2025-08-07 10:48:04.709 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - null null
+2025-08-07 10:48:04.711 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-08-07 10:48:04.712 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 10:48:04.871 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 162.1198ms
+2025-08-07 10:48:06.776 +05:30 [DBG] Connection id "0HNELE7462PUU" received FIN.
+2025-08-07 10:48:06.791 +05:30 [DBG] The connection queue processing loop for 0HNELE7462PUU completed.
+2025-08-07 10:48:06.795 +05:30 [DBG] Connection id "0HNELE7462PUU" is closed. The last processed stream ID was 7.
+2025-08-07 10:48:06.796 +05:30 [DBG] Connection id "0HNELE7462PUU" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:48:06.802 +05:30 [DBG] Connection id "0HNELE7462PUU" stopped.
+2025-08-07 10:48:12.348 +05:30 [DBG] Connection id "0HNELE7462PUV" accepted.
+2025-08-07 10:48:12.351 +05:30 [DBG] Connection id "0HNELE7462PUV" started.
+2025-08-07 10:48:12.358 +05:30 [DBG] Connection 0HNELE7462PUV established using the following protocol: "Tls13"
+2025-08-07 10:48:12.362 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User/log - null null
+2025-08-07 10:48:12.368 +05:30 [DBG] 2 candidate(s) found for the request path '/api/User/log'
+2025-08-07 10:48:12.373 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)' with route pattern 'api/User/log' is valid for the request path '/api/User/log'
+2025-08-07 10:48:12.375 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetById (Student_CRUD)' with route pattern 'api/User/{sid}' is valid for the request path '/api/User/log'
+2025-08-07 10:48:12.378 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)'
+2025-08-07 10:48:12.382 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:48:12.387 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)'
+2025-08-07 10:48:12.414 +05:30 [INF] Route matched with {action = "LogTest", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult LogTest() on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:48:12.417 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:48:12.419 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:48:12.420 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:48:12.421 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:48:12.422 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:48:12.426 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:48:12.645 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-08-07 10:48:12.766 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:48:12.769 +05:30 [INF] LogTest endpoint called.
+2025-08-07 10:48:12.772 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:48:12.776 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:48:12.777 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:48:12.778 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:48:12.780 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response.
+2025-08-07 10:48:12.781 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2025-08-07 10:48:12.786 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.LogTest (Student_CRUD) in 360.5095ms
+2025-08-07 10:48:12.787 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.LogTest (Student_CRUD)'
+2025-08-07 10:48:12.789 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User/log - 200 null text/plain; charset=utf-8 427.5449ms
+2025-08-07 10:48:16.494 +05:30 [DBG] Connection id "0HNELE7462PUV" received FIN.
+2025-08-07 10:48:16.496 +05:30 [DBG] Connection id "0HNELE7462PUV" is closed. The last processed stream ID was 1.
+2025-08-07 10:48:16.496 +05:30 [DBG] The connection queue processing loop for 0HNELE7462PUV completed.
+2025-08-07 10:48:16.498 +05:30 [DBG] Connection id "0HNELE7462PUV" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:48:16.509 +05:30 [DBG] Connection id "0HNELE7462PUV" stopped.
+2025-08-07 10:48:23.820 +05:30 [DBG] Connection id "0HNELE7462PV0" accepted.
+2025-08-07 10:48:23.824 +05:30 [DBG] Connection id "0HNELE7462PV0" started.
+2025-08-07 10:48:23.830 +05:30 [DBG] Connection 0HNELE7462PV0 established using the following protocol: "Tls13"
+2025-08-07 10:48:23.833 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - null null
+2025-08-07 10:48:23.835 +05:30 [DBG] 2 candidate(s) found for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:48:23.836 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)' with route pattern 'api/User/pagedAndSearch' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:48:23.837 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetById (Student_CRUD)' with route pattern 'api/User/{sid}' is valid for the request path '/api/User/pagedAndSearch'
+2025-08-07 10:48:23.838 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:48:23.839 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 10:48:23.840 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:48:23.850 +05:30 [INF] Route matched with {action = "GetPaginatedUsers", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetPaginatedUsers(System.String, Int32, Int32) on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 10:48:23.851 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 10:48:23.853 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 10:48:23.854 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 10:48:23.855 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 10:48:23.856 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 10:48:23.857 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:48:23.868 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 10:48:23.893 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' ...
+2025-08-07 10:48:23.897 +05:30 [DBG] Attempting to bind parameter 'name' of type 'System.String' using the name '' in request data ...
+2025-08-07 10:48:23.898 +05:30 [DBG] Could not find a value in the request with name '' for binding parameter 'name' of type 'System.String'.
+2025-08-07 10:48:23.899 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:48:23.900 +05:30 [DBG] Done attempting to bind parameter 'name' of type 'System.String'.
+2025-08-07 10:48:23.901 +05:30 [DBG] Attempting to validate the bound parameter 'name' of type 'System.String' ...
+2025-08-07 10:48:23.903 +05:30 [DBG] Done attempting to validate the bound parameter 'name' of type 'System.String'.
+2025-08-07 10:48:23.905 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:48:23.912 +05:30 [DBG] Attempting to bind parameter 'pageNumber' of type 'System.Int32' using the name 'pageNumber' in request data ...
+2025-08-07 10:48:23.923 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:48:23.924 +05:30 [DBG] Done attempting to bind parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:48:23.927 +05:30 [DBG] Attempting to validate the bound parameter 'pageNumber' of type 'System.Int32' ...
+2025-08-07 10:48:23.929 +05:30 [DBG] Done attempting to validate the bound parameter 'pageNumber' of type 'System.Int32'.
+2025-08-07 10:48:23.929 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:48:23.930 +05:30 [DBG] Attempting to bind parameter 'pageSize' of type 'System.Int32' using the name 'pageSize' in request data ...
+2025-08-07 10:48:23.931 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:48:23.932 +05:30 [DBG] Done attempting to bind parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:48:23.933 +05:30 [DBG] Attempting to validate the bound parameter 'pageSize' of type 'System.Int32' ...
+2025-08-07 10:48:23.933 +05:30 [DBG] Done attempting to validate the bound parameter 'pageSize' of type 'System.Int32'.
+2025-08-07 10:48:24.444 +05:30 [DBG] Entity Framework Core 9.0.8 initialized 'MySocialAppDBContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.8' with options: EngineType=SqlServer 
+2025-08-07 10:48:24.523 +05:30 [DBG] Compiling query expression: 
+'DbSet<UserTable>()
+    .Where(u => u.status == (int?)1)
+    .Skip(__p_0)
+    .Take(__p_1)'
+2025-08-07 10:48:24.701 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-08-07 10:48:24.702 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-08-07 10:48:24.832 +05:30 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<UserTable>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: UserTable.UserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: UserTable.Age (int?), 1], [Property: UserTable.Email (string) MaxLength(100) ANSI, 2], [Property: UserTable.Password (string) MaxLength(100) ANSI, 3], [Property: UserTable.PhoneNumber (string) MaxLength(100) ANSI, 4], [Property: UserTable.UserName (string) MaxLength(100) ANSI, 5], [Property: UserTable.UserSID (string) MaxLength(100) ANSI, 6], [Property: UserTable.status (int?), 7] }
+        SELECT u.UserId, u.Age, u.Email, u.Password, u.PhoneNumber, u.UserName, u.UserSID, u.status
+        FROM UserTable AS u
+        WHERE u.status == 1
+        OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: UserTable.UserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: UserTable.Age (int?), 1], [Property: UserTable.Email (string) MaxLength(100) ANSI, 2], [Property: UserTable.Password (string) MaxLength(100) ANSI, 3], [Property: UserTable.PhoneNumber (string) MaxLength(100) ANSI, 4], [Property: UserTable.UserName (string) MaxLength(100) ANSI, 5], [Property: UserTable.UserSID (string) MaxLength(100) ANSI, 6], [Property: UserTable.status (int?), 7] }
+        SELECT u.UserId, u.Age, u.Email, u.Password, u.PhoneNumber, u.UserName, u.UserSID, u.status
+        FROM UserTable AS u
+        WHERE u.status == 1
+        OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        UserTable entity;
+        entity = 
+        {
+            MaterializationContext materializationContext1;
+            IEntityType entityType1;
+            UserTable instance1;
+            InternalEntityEntry entry1;
+            bool hasNullKey1;
+            materializationContext1 = new MaterializationContext(
+                [LIFTABLE Constant: ValueBuffer | Resolver: _ => (object)ValueBuffer.Empty], 
+                queryContext.Context
+            );
+            instance1 = default(UserTable);
+            entry1 = queryContext.TryGetEntry(
+                key: [LIFTABLE Constant: Key: UserTable.UserId PK | Resolver: c => c.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable").FindPrimaryKey()], 
+                keyValues: new object[]{ (object)dataReader.GetInt32(0) }, 
+                throwOnNullKey: True, 
+                hasNullKey: hasNullKey1);
+            !(hasNullKey1) ? entry1 != default(InternalEntityEntry) ? 
+            {
+                entityType1 = entry1.EntityType;
+                return instance1 = (UserTable)entry1.Entity;
+            } : 
+            {
+                ISnapshot shadowSnapshot1;
+                shadowSnapshot1 = [LIFTABLE Constant: Snapshot | Resolver: _ => Snapshot.Empty];
+                entityType1 = [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{0} => namelessParameter{0}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")];
+                instance1 = switch (entityType1)
+                {
+                    case [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{1} => namelessParameter{1}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")]: 
+                        {
+                            return 
+                            {
+                                UserTable instance;
+                                instance = new UserTable();
+                                instance.<UserId>k__BackingField = dataReader.GetInt32(0);
+                                instance.<Age>k__BackingField = dataReader.IsDBNull(1) ? default(int?) : (int?)dataReader.GetInt32(1);
+                                instance.<Email>k__BackingField = dataReader.IsDBNull(2) ? default(string) : dataReader.GetString(2);
+                                instance.<Password>k__BackingField = dataReader.IsDBNull(3) ? default(string) : dataReader.GetString(3);
+                                instance.<PhoneNumber>k__BackingField = dataReader.IsDBNull(4) ? default(string) : dataReader.GetString(4);
+                                instance.<UserName>k__BackingField = dataReader.IsDBNull(5) ? default(string) : dataReader.GetString(5);
+                                instance.<UserSID>k__BackingField = dataReader.IsDBNull(6) ? default(string) : dataReader.GetString(6);
+                                instance.<status>k__BackingField = dataReader.IsDBNull(7) ? default(int?) : (int?)dataReader.GetInt32(7);
+                                (instance is IInjectableService) ? ((IInjectableService)instance).Injected(
+                                    context: materializationContext1.Context, 
+                                    entity: instance, 
+                                    queryTrackingBehavior: TrackAll, 
+                                    structuralType: [LIFTABLE Constant: EntityType: UserTable | Resolver: namelessParameter{2} => namelessParameter{2}.Dependencies.Model.FindEntityType("User.Model.Models.MySocialDB.UserTable")]) : default(void);
+                                return instance;
+                            }}
+                    default: 
+                        default(UserTable)
+                }
+                ;
+                entry1 = entityType1 == default(IEntityType) ? default(InternalEntityEntry) : queryContext.StartTracking(
+                    entityType: entityType1, 
+                    entity: instance1, 
+                    snapshot: shadowSnapshot1);
+                return instance1;
+            } : default(void);
+            return instance1;
+        };
+        return entity;
+    }, 
+    contextType: User.Model.Models.MySocialDB.MySocialAppDBContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-07 10:48:24.867 +05:30 [DBG] Creating DbConnection.
+2025-08-07 10:48:24.894 +05:30 [DBG] Created DbConnection. (23ms).
+2025-08-07 10:48:24.898 +05:30 [DBG] Opening connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:48:25.378 +05:30 [DBG] Opened connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:48:25.384 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-07 10:48:25.389 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (6ms).
+2025-08-07 10:48:25.400 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (17ms).
+2025-08-07 10:48:25.411 +05:30 [DBG] Executing DbCommand [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:48:25.603 +05:30 [INF] Executed DbCommand (194ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserId], [u].[Age], [u].[Email], [u].[Password], [u].[PhoneNumber], [u].[UserName], [u].[UserSID], [u].[status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] = 1
+ORDER BY (SELECT 1)
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2025-08-07 10:48:25.640 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:48:25.671 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:48:25.673 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:48:25.674 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:48:25.675 +05:30 [DBG] Context 'MySocialAppDBContext' started tracking 'UserTable' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-08-07 10:48:25.678 +05:30 [DBG] Closing data reader to 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:48:25.687 +05:30 [DBG] A data reader for 'UserCRUD' on server 'ADMIN' is being disposed after spending 78ms reading results.
+2025-08-07 10:48:25.691 +05:30 [DBG] Closing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:48:25.696 +05:30 [DBG] Closed connection to database 'UserCRUD' on server 'ADMIN' (5ms).
+2025-08-07 10:48:25.717 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 10:48:25.719 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 10:48:25.720 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 10:48:25.720 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 10:48:25.721 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-07 10:48:25.722 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[User.Model.ResponseModel.UserResponseModel, User.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-07 10:48:25.753 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD) in 1895.6892ms
+2025-08-07 10:48:25.754 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.GetPaginatedUsers (Student_CRUD)'
+2025-08-07 10:48:25.756 +05:30 [DBG] 'MySocialAppDBContext' disposed.
+2025-08-07 10:48:25.767 +05:30 [DBG] Disposing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 10:48:25.771 +05:30 [DBG] Disposed connection to database '' on server '' (3ms).
+2025-08-07 10:48:25.772 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User/pagedAndSearch?pageNumber=1&pageSize=5 - 200 null application/json; charset=utf-8 1939.6684ms
+2025-08-07 10:48:26.508 +05:30 [DBG] Connection id "0HNELE7462PV0" received FIN.
+2025-08-07 10:48:26.510 +05:30 [DBG] Connection id "0HNELE7462PV0" is closed. The last processed stream ID was 1.
+2025-08-07 10:48:26.511 +05:30 [DBG] The connection queue processing loop for 0HNELE7462PV0 completed.
+2025-08-07 10:48:26.514 +05:30 [DBG] Connection id "0HNELE7462PV0" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 10:48:26.522 +05:30 [DBG] Connection id "0HNELE7462PV0" stopped.
+2025-08-07 11:13:58.600 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-08-07 11:13:58.706 +05:30 [DBG] Hosting starting
+2025-08-07 11:13:58.944 +05:30 [INF] Now listening on: https://localhost:7087
+2025-08-07 11:13:58.945 +05:30 [INF] Now listening on: http://localhost:5131
+2025-08-07 11:13:58.945 +05:30 [DBG] Loaded hosting startup assembly Student_CRUD
+2025-08-07 11:13:58.946 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-08-07 11:13:58.947 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-08-07 11:13:58.948 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-07 11:13:58.949 +05:30 [INF] Hosting environment: Development
+2025-08-07 11:13:58.949 +05:30 [INF] Content root path: E:\Prioxis\Student_CRUD
+2025-08-07 11:13:58.950 +05:30 [DBG] Hosting started
+2025-08-07 11:13:59.211 +05:30 [DBG] Connection id "0HNELELK2ONSN" received FIN.
+2025-08-07 11:13:59.217 +05:30 [DBG] Connection id "0HNELELK2ONSN" accepted.
+2025-08-07 11:13:59.219 +05:30 [DBG] Connection id "0HNELELK2ONSN" started.
+2025-08-07 11:13:59.246 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-08-07 11:13:59.292 +05:30 [DBG] Connection id "0HNELELK2ONSN" stopped.
+2025-08-07 11:13:59.298 +05:30 [DBG] Connection id "0HNELELK2ONSN" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 11:14:01.223 +05:30 [DBG] Connection id "0HNELELK2ONSO" accepted.
+2025-08-07 11:14:01.260 +05:30 [DBG] Connection id "0HNELELK2ONSO" started.
+2025-08-07 11:14:01.379 +05:30 [DBG] Connection 0HNELELK2ONSO established using the following protocol: "Tls13"
+2025-08-07 11:14:01.529 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/index.html - null null
+2025-08-07 11:14:01.857 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-08-07 11:14:01.886 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-08-07 11:14:01.888 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 11:14:02.036 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2025-08-07 11:14:02.039 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2025-08-07 11:14:02.080 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2025-08-07 11:14:02.083 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2025-08-07 11:14:02.088 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/index.html - 200 null text/html;charset=utf-8 569.7399ms
+2025-08-07 11:14:02.118 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - null null
+2025-08-07 11:14:02.119 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/_vs/browserLink - null null
+2025-08-07 11:14:02.144 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 26.2198ms
+2025-08-07 11:14:02.258 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/_vs/browserLink - 200 null text/javascript; charset=UTF-8 139.4588ms
+2025-08-07 11:14:02.305 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - null null
+2025-08-07 11:14:02.311 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-08-07 11:14:02.312 +05:30 [DBG] Request did not match any endpoints
+2025-08-07 11:14:02.559 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 254.6909ms
+2025-08-07 11:14:04.086 +05:30 [DBG] Connection id "0HNELELK2ONSO" received FIN.
+2025-08-07 11:14:04.094 +05:30 [DBG] The connection queue processing loop for 0HNELELK2ONSO completed.
+2025-08-07 11:14:04.096 +05:30 [DBG] Connection id "0HNELELK2ONSO" is closed. The last processed stream ID was 7.
+2025-08-07 11:14:04.100 +05:30 [DBG] Connection id "0HNELELK2ONSO" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 11:14:04.114 +05:30 [DBG] Connection id "0HNELELK2ONSO" stopped.
+2025-08-07 11:14:49.495 +05:30 [DBG] Connection id "0HNELELK2ONSP" accepted.
+2025-08-07 11:14:49.499 +05:30 [DBG] Connection id "0HNELELK2ONSP" started.
+2025-08-07 11:14:49.509 +05:30 [DBG] Connection 0HNELELK2ONSP established using the following protocol: "Tls13"
+2025-08-07 11:14:49.513 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7087/api/User - null null
+2025-08-07 11:14:49.522 +05:30 [DBG] 1 candidate(s) found for the request path '/api/User'
+2025-08-07 11:14:49.528 +05:30 [DBG] Endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)' with route pattern 'api/User' is valid for the request path '/api/User'
+2025-08-07 11:14:49.530 +05:30 [DBG] Request matched endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)'
+2025-08-07 11:14:49.534 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-08-07 11:14:49.542 +05:30 [INF] Executing endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)'
+2025-08-07 11:14:49.580 +05:30 [INF] Route matched with {action = "GetAll", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll() on controller Student_CRUD.Controllers.UserController (Student_CRUD).
+2025-08-07 11:14:49.586 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2025-08-07 11:14:49.588 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2025-08-07 11:14:49.591 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-08-07 11:14:49.592 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2025-08-07 11:14:49.593 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-08-07 11:14:49.596 +05:30 [DBG] Executing controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 11:14:49.848 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-08-07 11:14:49.975 +05:30 [DBG] Executed controller factory for controller Student_CRUD.Controllers.UserController (Student_CRUD)
+2025-08-07 11:14:50.475 +05:30 [DBG] Entity Framework Core 9.0.8 initialized 'MySocialAppDBContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:9.0.8' with options: EngineType=SqlServer 
+2025-08-07 11:14:50.587 +05:30 [DBG] Compiling query expression: 
+'DbSet<UserTable>()
+    .Where(u => u.status != (int?)3)
+    .Select(u => new UserResponseModel{ 
+        UserSID = u.UserSID, 
+        UserName = u.UserName, 
+        Email = u.Email, 
+        PhoneNumber = u.PhoneNumber, 
+        Age = u.Age ?? 0, 
+        status = (int?)(u.status ?? 1) 
+    }
+    )'
+2025-08-07 11:14:50.885 +05:30 [DBG] Generated query execution expression: 
+'queryContext => SingleQueryingEnumerable.Create<UserResponseModel>(
+    relationalQueryContext: (RelationalQueryContext)queryContext, 
+    relationalCommandResolver: parameters => [LIFTABLE Constant: RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            UserSID -> 0
+            UserName -> 1
+            Email -> 2
+            PhoneNumber -> 3
+            Age -> 4
+            status -> 5
+        SELECT u.UserSID, u.UserName, u.Email, u.PhoneNumber, COALESCE(u.Age, 0) AS Age, COALESCE(u.status, 1) AS status
+        FROM UserTable AS u
+        WHERE u.status != 3) | Resolver: c => new RelationalCommandCache(
+        c.Dependencies.MemoryCache, 
+        c.RelationalDependencies.QuerySqlGeneratorFactory, 
+        c.RelationalDependencies.RelationalParameterBasedSqlProcessorFactory, 
+        Projection Mapping:
+            UserSID -> 0
+            UserName -> 1
+            Email -> 2
+            PhoneNumber -> 3
+            Age -> 4
+            status -> 5
+        SELECT u.UserSID, u.UserName, u.Email, u.PhoneNumber, COALESCE(u.Age, 0) AS Age, COALESCE(u.status, 1) AS status
+        FROM UserTable AS u
+        WHERE u.status != 3, 
+        False, 
+        new HashSet<string>(
+            new string[]{ }, 
+            StringComparer.Ordinal
+        )
+    )].GetRelationalCommandTemplate(parameters), 
+    readerColumns: null, 
+    shaper: (queryContext, dataReader, resultContext, resultCoordinator) => 
+    {
+        string value1;
+        string value2;
+        string value3;
+        string value4;
+        int? value5;
+        int? value6;
+        value1 = dataReader.IsDBNull(0) ? default(string) : dataReader.GetString(0);
+        value2 = dataReader.IsDBNull(1) ? default(string) : dataReader.GetString(1);
+        value3 = dataReader.IsDBNull(2) ? default(string) : dataReader.GetString(2);
+        value4 = dataReader.IsDBNull(3) ? default(string) : dataReader.GetString(3);
+        value5 = dataReader.IsDBNull(4) ? default(int?) : (int?)dataReader.GetInt32(4);
+        value6 = dataReader.IsDBNull(5) ? default(int?) : (int?)dataReader.GetInt32(5);
+        return new UserResponseModel{ 
+            UserSID = value1, 
+            UserName = value2, 
+            Email = value3, 
+            PhoneNumber = value4, 
+            Age = (int)value5, 
+            status = value6 
+        }
+        ;
+    }, 
+    contextType: User.Model.Models.MySocialDB.MySocialAppDBContext, 
+    standAloneStateManager: False, 
+    detailedErrorsEnabled: False, 
+    threadSafetyChecksEnabled: True)'
+2025-08-07 11:14:50.928 +05:30 [DBG] Creating DbConnection.
+2025-08-07 11:14:50.958 +05:30 [DBG] Created DbConnection. (29ms).
+2025-08-07 11:14:50.962 +05:30 [DBG] Opening connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 11:14:51.421 +05:30 [DBG] Opened connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 11:14:51.425 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-08-07 11:14:51.433 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (8ms).
+2025-08-07 11:14:51.436 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (11ms).
+2025-08-07 11:14:51.442 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserSID], [u].[UserName], [u].[Email], [u].[PhoneNumber], COALESCE([u].[Age], 0) AS [Age], COALESCE([u].[status], 1) AS [status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] <> 3 OR [u].[status] IS NULL
+2025-08-07 11:14:51.602 +05:30 [INF] Executed DbCommand (155ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[UserSID], [u].[UserName], [u].[Email], [u].[PhoneNumber], COALESCE([u].[Age], 0) AS [Age], COALESCE([u].[status], 1) AS [status]
+FROM [UserTable] AS [u]
+WHERE [u].[status] <> 3 OR [u].[status] IS NULL
+2025-08-07 11:14:51.618 +05:30 [DBG] Closing data reader to 'UserCRUD' on server 'ADMIN'.
+2025-08-07 11:14:51.628 +05:30 [DBG] A data reader for 'UserCRUD' on server 'ADMIN' is being disposed after spending 17ms reading results.
+2025-08-07 11:14:51.632 +05:30 [DBG] Closing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 11:14:51.640 +05:30 [DBG] Closed connection to database 'UserCRUD' on server 'ADMIN' (8ms).
+2025-08-07 11:14:51.645 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-08-07 11:14:51.653 +05:30 [DBG] No information found on request to perform content negotiation.
+2025-08-07 11:14:51.654 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-08-07 11:14:51.655 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-08-07 11:14:51.656 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2025-08-07 11:14:51.657 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[User.Model.ResponseModel.UserResponseModel, User.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-08-07 11:14:51.691 +05:30 [INF] Executed action Student_CRUD.Controllers.UserController.GetAll (Student_CRUD) in 2094.2663ms
+2025-08-07 11:14:51.692 +05:30 [INF] Executed endpoint 'Student_CRUD.Controllers.UserController.GetAll (Student_CRUD)'
+2025-08-07 11:14:51.696 +05:30 [DBG] 'MySocialAppDBContext' disposed.
+2025-08-07 11:14:51.702 +05:30 [DBG] Disposing connection to database 'UserCRUD' on server 'ADMIN'.
+2025-08-07 11:14:51.704 +05:30 [DBG] Disposed connection to database '' on server '' (3ms).
+2025-08-07 11:14:51.706 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7087/api/User - 200 null application/json; charset=utf-8 2193.2465ms
+2025-08-07 11:14:52.541 +05:30 [DBG] Connection id "0HNELELK2ONSP" received FIN.
+2025-08-07 11:14:52.542 +05:30 [DBG] Connection id "0HNELELK2ONSP" is closed. The last processed stream ID was 1.
+2025-08-07 11:14:52.542 +05:30 [DBG] The connection queue processing loop for 0HNELELK2ONSP completed.
+2025-08-07 11:14:52.543 +05:30 [DBG] Connection id "0HNELELK2ONSP" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-08-07 11:14:52.547 +05:30 [DBG] Connection id "0HNELELK2ONSP" stopped.

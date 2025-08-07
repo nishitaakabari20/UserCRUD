@@ -1,0 +1,14 @@
+E:\Prioxis\User.Model\bin\Debug\net8.0\User.Model.deps.json
+E:\Prioxis\User.Model\bin\Debug\net8.0\User.Model.runtimeconfig.json
+E:\Prioxis\User.Model\bin\Debug\net8.0\User.Model.dll
+E:\Prioxis\User.Model\bin\Debug\net8.0\User.Model.pdb
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.csproj.AssemblyReference.cache
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.GeneratedMSBuildEditorConfig.editorconfig
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.AssemblyInfoInputs.cache
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.AssemblyInfo.cs
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.csproj.CoreCompileInputs.cache
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.dll
+E:\Prioxis\User.Model\obj\Debug\net8.0\refint\User.Model.dll
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.pdb
+E:\Prioxis\User.Model\obj\Debug\net8.0\User.Model.genruntimeconfig.cache
+E:\Prioxis\User.Model\obj\Debug\net8.0\ref\User.Model.dll
